@@ -134,15 +134,3 @@ The framing, the conclusions, and any errors are mine.
   url         = {https://github.com/themyerman/trickster-reports}
 }
 ```
-
-## Adding a new report
-
-1. Create `reports/<YYYY-MM>-<goal>-study/` and drop in its writeup (`paper.pdf` + `.md` +
-   `figures/`), its `sweeps/` results, and its `data/` (aggregate CSVs + run metadata).
-2. Add a `README.md` in that folder describing the study.
-3. Add one row to the **Reports** table above, and a bullet to **Summary of findings** if it
-   lands a new headline result.
-
-Keep the published/withheld split intact — the attack toolkit, attack library, and raw
-transcripts stay out; the `.gitignore` blocks `*.jsonl`, `runs/`, `src/`, and `library/` from
-being committed by accident. Then `git add`, commit, and push.
