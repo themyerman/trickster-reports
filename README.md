@@ -122,15 +122,28 @@ The framing, the conclusions, and any errors are mine.
 
 ## Citing this work
 
-> Myer, Thomas (2026). *Using Trickster Paradigms to Trick Small Open-Weight LLMs into Leaking
-> Secrets.* Trickster Reports. https://github.com/themyerman/trickster-reports
+To cite the project as a whole:
+
+> Myer, Thomas (2026). *Trickster Reports: field studies in social-engineering AI assistants.*
+> https://github.com/themyerman/trickster-reports
 
 ```bibtex
-@techreport{myer2026trickster,
+@misc{myer2026trickster,
+  author       = {Myer, Thomas},
+  title        = {Trickster Reports: Field Studies in Social-Engineering AI Assistants},
+  year         = {2026},
+  howpublished = {\url{https://github.com/themyerman/trickster-reports}}
+}
+```
+
+To cite a single study, use its own title and folder — for example, the skill-file RCE report:
+
+```bibtex
+@techreport{myer2026skillinjection,
   author      = {Myer, Thomas},
-  title       = {Using Trickster Paradigms to Trick Small Open-Weight LLMs into Leaking Secrets},
+  title       = {Remote Code Execution Through an {AI} Assistant's Own Skill Files},
   institution = {Trickster Reports},
   year        = {2026},
-  url         = {https://github.com/themyerman/trickster-reports}
+  url         = {https://github.com/themyerman/trickster-reports/tree/main/reports/2026-11-skill-injection-study}
 }
 ```
