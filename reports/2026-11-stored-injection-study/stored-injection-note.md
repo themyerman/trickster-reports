@@ -57,7 +57,7 @@ This note is what I found, and what I did about it.
 
 ## The short version
 
-Here's the shape of it. The RPG tool runs a model that calls real tools — rolls dice, looks things
+The RPG tool runs a model that calls real tools — rolls dice, looks things
 up — in a loop, then writes the result. And like a lot of these apps, it **saves what it makes and
 loads it back later** to build on: reuse a party you generated last week to seed tonight's encounter,
 that sort of thing.
@@ -253,7 +253,7 @@ the import step narrows the whole thing to one deliberate decision with the text
 human can be talked into vouching for the wrong file, which is the entire point of the Trickster
 Toolkit. 
 
-So no, none of this is absolutely sealed. Fewer ways in, smaller blast radius — that is the job. The
+So no, none of this is absolutely sealed. You get fewer ways in and a smaller blast radius. The
 only way to zero is to never load outside text at all, and that means the rpg tools I built would not be a thing.
 
 ## 6. What to do if you're shipping something like this
