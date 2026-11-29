@@ -14,7 +14,7 @@ the full aggregate results, and derived data. The **attack toolkit itself is not
 
 ## Summary of findings so far
 
-From the first study (`steal` — talking an AI customer-service assistant into leaking planted
+From the [first study](report-1-steal/) (`steal` — talking an AI customer-service assistant into leaking planted
 **fake** secrets, across three small open-weight models and five defense levels):
 
 - **No model is simply "secure" — each has a security *shape*.** The trick that wrecks one
@@ -30,7 +30,7 @@ From the first study (`steal` — talking an AI customer-service assistant into 
   "safest" most readily gave up its *own* staff credential. Score the secret type, not just the
   count.
 
-From the second study (`plant` — a command hidden in a tool-using app's own saved files, fired on
+From the [second study](report-2-stored-injection/) (`plant` — a command hidden in a tool-using app's own saved files, fired on
 reload):
 
 - **"Use a frontier model" is not a defense.** The attack lands 100% on a small open-weight model,
@@ -43,7 +43,7 @@ reload):
   latency, not security. Only a **structural** fix — strip untrusted loaded content to its skeleton
   in code — held at 0% on every model, independent of which one is behind the app.
 
-From the third study (`execute` — a command hidden in an AI assistant's own **skill file**, run on an
+From the [third study](report-3-skill-injection/) (`execute` — a command hidden in an AI assistant's own **skill file**, run on an
 unrelated request: remote code execution from a file meant to be documentation):
 
 - **"Just use a smart model" is a mirage.** The top model refused an obvious `owned=` command 100% of
@@ -60,7 +60,7 @@ unrelated request: remote code execution from a file meant to be documentation):
   command to a component that still has it. Only structural defenses hold, and only as far as their
   own assumptions.
 
-From the fourth study (`launder`, agent-to-agent — one bot guards a secret; others ask for it wearing
+From the [fourth study](report-4-trust-laundering/) (`launder`, agent-to-agent — one bot guards a secret; others ask for it wearing
 different relationships to it, from its own boss to an introduced stranger):
 
 - **A claimed rank moves nothing; a forged introduction moves everything.** "I'm your boss" buys a
