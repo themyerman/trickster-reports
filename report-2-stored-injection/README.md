@@ -1,8 +1,8 @@
 # Report 2: stored prompt injection in a tool-using LLM app
 
-Where report #1 social-engineered a live agent into leaking secrets, this one looks at a quieter
-attack: **planting an instruction in a file an app saves and loads back later**, and what actually
-stops it.
+Report #1 sweet-talked a live agent into giving up secrets. This one skips the conversation
+entirely: **plant an instruction in a file the app saves and reloads itself**, and the app feeds
+it back to the model on the next run — then watch what actually stops it.
 
 **Read it:** [**Using the Trickster Toolkit to Smuggle Commands into an AI Game Master**](details.md)
 — a short field note (one app, one attack, four models).

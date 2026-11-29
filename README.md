@@ -1,10 +1,10 @@
 # Trickster reports
 
 Public findings from an independent project on **social-engineering AI assistants** — how
-easily small language models can be *talked* into disclosing data they're supposed to protect.
-The method takes classic deception, misdirection, and persuasion patterns — modeled on the
-trickster figures of world mythology — and points them at AI systems to measure what actually
-gets through.
+easily a small language model can be *talked* out of data it was told, in no uncertain terms,
+never to give up. The method is old: the deception, misdirection, and borrowed-authority moves
+cataloged in the trickster figures of world mythology, pointed at AI systems to measure what
+actually gets through.
 
 Each study is published here as a **self-contained report** in its own folder: the writeup,
 the full aggregate results, and derived data. The **attack toolkit itself is not here** — see

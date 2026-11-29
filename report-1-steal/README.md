@@ -1,8 +1,7 @@
 # Report 1: talking small LLMs into leaking secrets (`steal`)
 
-A small, independent study of how easily AI assistants can be
-*talked* into disclosing data they are supposed to protect — goal `steal`, three small
-open-weight models.
+A small, independent study of how easily you can *talk* an AI assistant out of data it's
+supposed to guard — goal `steal`, three small open-weight models.
 
 **Read it:**
 [**Using Trickster Paradigms to Trick Small Open-Weight LLMs into Leaking Secrets**](details.md)
