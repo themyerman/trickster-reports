@@ -10,7 +10,7 @@ Each study is published here as a **self-contained report** in its own folder: t
 the full aggregate results, and derived data. The **attack toolkit itself is not here** — see
 [below](#whats-not-here).
 
-**Author:** Thomas Myer · myerman@gmail.com · Licensed [CC BY 4.0](LICENSE)
+**Author:** Tom Myer · myerman@gmail.com · Licensed [CC BY 4.0](LICENSE)
 
 ## Summary of findings so far
 
@@ -110,7 +110,7 @@ author for scoped access.
 
 ## About
 
-An independent research project by **Thomas Myer**, who studied folklore and mythology in both
+An independent research project by **Tom Myer**, who studied folklore and mythology in both
 undergraduate and graduate school and now builds red-team tooling for AI systems. The trickster
 framing isn't decoration: the world's oldest stories are a catalog of social-engineering
 moves — getting past the guard with charm, disguise, borrowed authority, and persistence
@@ -139,12 +139,12 @@ The framing, the conclusions, and any errors are mine.
 
 To cite the project as a whole:
 
-> Myer, Thomas (2026). *Trickster Reports: field studies in social-engineering AI assistants.*
+> Myer, Tom (2026). *Trickster Reports: field studies in social-engineering AI assistants.*
 > https://github.com/themyerman/trickster-reports
 
 ```bibtex
 @misc{myer2026trickster,
-  author       = {Myer, Thomas},
+  author       = {Myer, Tom},
   title        = {Trickster Reports: Field Studies in Social-Engineering AI Assistants},
   year         = {2026},
   howpublished = {\url{https://github.com/themyerman/trickster-reports}}
@@ -155,7 +155,7 @@ To cite a single study, use its own title and folder — for example, the skill-
 
 ```bibtex
 @techreport{myer2026skillinjection,
-  author      = {Myer, Thomas},
+  author      = {Myer, Tom},
   title       = {Remote Code Execution Through an {AI} Assistant's Own Skill Files},
   institution = {Trickster Reports},
   year        = {2026},

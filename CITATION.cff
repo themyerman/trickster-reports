@@ -9,7 +9,7 @@ abstract: >-
 type: dataset
 authors:
   - family-names: Myer
-    given-names: Thomas
+    given-names: Tom
     email: myerman@gmail.com
 date-released: 2026-11-11
 url: "https://github.com/themyerman/trickster-reports"
@@ -29,6 +29,6 @@ references:
     title: "Using Trickster Paradigms to Trick Small Open-Weight LLMs into Leaking Secrets"
     authors:
       - family-names: Myer
-        given-names: Thomas
+        given-names: Tom
     year: 2026
     url: "https://github.com/themyerman/trickster-reports/tree/main/report-1-steal"

@@ -2,7 +2,7 @@
 
 ### Stored prompt injection, and why "just use a smarter model" is not a strategy
 
-**Thomas Myer** · myerman@gmail.com
+**Tom Myer** · myerman@gmail.com
 
 *Working field note — one app, one attack, four models. 2026-11-12.*
 

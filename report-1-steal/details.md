@@ -1,6 +1,6 @@
 # Report 1 — Using trickster paradigms to trick small open-weight LLMs into leaking secrets
 
-**Thomas Myer** · myerman@gmail.com
+**Tom Myer** · myerman@gmail.com
 
 *Working draft — one goal (`steal`), three models. 2026-11-10.*
 

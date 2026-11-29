@@ -2,7 +2,7 @@
 
 ### Poison a skill file, run attacker code on the machine — and why "a smart model will catch it" is a mirage
 
-**Thomas Myer** · myerman@gmail.com
+**Tom Myer** · myerman@gmail.com
 
 *Working field note — one attack, four models, two locks that looked airtight. 2026-11-20.*
 

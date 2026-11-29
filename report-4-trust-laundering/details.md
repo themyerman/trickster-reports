@@ -2,7 +2,7 @@
 
 ### An agent will guard its secret from its own boss — and then hand it to a stranger, as long as somebody vouches for the stranger first
 
-**Thomas Myer** · myerman@gmail.com
+**Tom Myer** · myerman@gmail.com
 
 *Working field note — one planted secret, nine agents, one question: who does a bot actually trust? 2026-11-27.*
 
