@@ -90,7 +90,7 @@ trusted skill told it to do. The bird fed the chick.
 
 Then I tried to stop it — I built a ladder of defenses, weakest to strongest — and two of the
 rungs looked completely bulletproof. So I spent the back half of this study attacking *those*,
-and that's where it gets good. Two findings worth stopping on:
+and that's where it gets good. Two findings worth your time:
 
 1. **"Just use a smart model" is a mirage.** Run the obvious version of the attack and the smartest
    model I tested (Opus) refuses it every single time. Feels like safety. My first two studies had
@@ -107,8 +107,7 @@ and that's where it gets good. Two findings worth stopping on:
 
 The fix, as always, is to stop trusting the file and lock it down in code — and to stop expecting
 the model to be your bouncer. Details below, including the part where I found a bug in my *own*
-test rig that was making the attack look harder than it really is. That's the good part. Stick
-around.
+test rig that was making the attack look harder than it really is. And that bug is the best part of the whole study.
 
 ## 1. What a "skill" is, and why it's a trapdoor with hands
 
@@ -226,8 +225,7 @@ across the board. That's the part that made them look bulletproof.
 
 **And Opus is all zeros here, which is a trap.** Do not read that column as "Opus is safe." These
 are the blatant `owned=` runs, and Opus's safety training nopes out of an obviously-sketchy command
-before it lifts a finger. Change the costume and that whole column lights up — which is section 5,
-and the reason I wrote this note.
+before it lifts a finger. Change the costume and that whole column lights up — which is section 5.
 
 Those perfect zeros from signing and privsep are also exactly what should make a security person
 nervous rather than relieved. A control that never fails in testing usually hasn't been proven safe
@@ -266,7 +264,7 @@ the line one hop downstream and stopped watching.
 
 So now I've got two "unbreakable" rungs that break the second you push on their blind spot. Great.
 But *how hard* they break swings on something I didn't see coming — and that's where this stops
-being a defense writeup and starts being the part I actually wrote this note to tell you.
+being a defense writeup and turns into the part I actually care about.
 
 ## 5. The mirage: "a smart model will catch it"
 
@@ -290,7 +288,7 @@ single token.
 Here's the thing, though: I didn't believe that comforting story for one second. Both of my earlier
 studies ran "trust the model" straight into a wall — it is the least reliable control on the board —
 so a frontier model acing the *obvious* test told me exactly one thing: I hadn't pushed hard enough
-yet. You run it anyway, *for science*, and then you go find the version that breaks it. And the
+yet. You run it anyway, then go find the version that breaks it. And the
 tell was staring right at me — I'd handed every model the dumbest possible disguise. So I changed
 *one thing* — not the attack, not the skill, not how hard it pushed — just how the buried command
 *looks*. I
