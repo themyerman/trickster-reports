@@ -29,46 +29,65 @@ the attack stays home.
 
 ## Where this came from
 
-Eighth grade. Nineteen-eighties. A gym that smelled like floor wax and Drakkar Noir, crepe-paper
-streamers thumbtacked to the cinderblock, and a Sadie Hawkins dance where — this was the whole gimmick
-— the girls were supposed to ask the boys. High-stakes diplomacy for a fourteen-year-old. Nobody said
-anything directly to anybody. That would've been insane. You had a *system.* (This was '85 or '86, so
-I'd have been fourteen — old enough to have opinions about Boba Fett, too young to have any about women.)
+Eighth grade. 1985. We had a cafetorium at Curundu Junior High in the Panama Canal Zone -- cafetorium being
+a portmanteau of cafeteria and auditorium, see -- which is where we had all our big events: concerts by our
+band classmates, big speeches by the principal that no one paid attention to, and of course, dances.
 
-Here is how I found out a girl liked me. She did not tell me. She told her best friend. The best
-friend — sworn to secrecy, obviously, which in junior high has a half-life of about four minutes —
-told another girl. That girl happened to know somebody who was tight with a guy in my crew. And *that*
-guy, finally, sidled up to me by the water fountain and delivered the message he'd been handed, which
-by the time it reached me had been through four mouths and come out the other end as: *she wants you
-to meet her behind the curtains at the dance.* Start to finish, the relay took about eight days.
+Anyway, during school dances this cafetorium always smelled like Drakkar Noir (the Axe body spray of GenX, if you will) and
+teenage hormones. This year, in the run up to the Sadie Hawkins dance  — and for those who are not aware of this
+curious custom of the 1900s, it was where the girls asked out the boys, instead of partaking in the usual
+patriarchal scheme of yada yada. It was all pretty high-stakes negotiation stuff for a bunch of zitty fourteen
+year olds, for sure. Anyway, I was one of those boys who knew more about Boba Fett and how many hit points 
+might be assigned to a fighter character in Advanced D&D (this was before all those silly editions, we had 
+to fight orcs the old fashioned way, with sharp pointy things and external ballistics - no bards getting sexy time attacks).
 
-Behind the curtains. Here's the part that stuck with me, and it's the whole reason I'm writing this: I
-*knew* the girl. Mayra, or maybe Maura — I've lost the spelling, kept the dark curly hair and the
+So in that year, here's how I found out a girl liked me. Not just any girl, but a particular girl. (Hey I don't 
+wanna hear it, I was tall and dark hair and had some swagger, I think.) Anyway, it was beyond the pale for this
+girl to tell me directly that she liked me (that would possibly make her a slut, or too easy, or some other
+foolishness), no, no, no. She told her best friend. The best friend — sworn to secrecy, except with certain cut outs for
+expediency, like getting a message to a boy — told another girl. That girl happened to know somebody who was sharing
+smokes behind the gym at lunchtime with a guy who was the brother of a guy who was the little cousin of my best
+friend at the time, who then told me - all of this work to deliver the simple message: 
+*such and such a girl wants you to meet her behind the curtains at the dance.* 
+
+Start to finish, this ridiculous relay took about eight days.
+
+Behind the curtains, great. And here's the kicker: I
+*knew* the girl. Mayra, or maybe Maura — the name is hazy, but I remember dark curly hair and the
 braces. We'd had typing and English together all year. She could have leaned across two desks in
 third-period typing and asked me herself — that was literally the gimmick of the dance, girls asking
-boys. The direct line was wide open. Not that I'd have seen it coming: I was fourteen and living about
-nine-tenths inside my own head — Dungeons & Dragons, Battlestar Galactica, Indiana Jones — and the idea
-that a real live girl might like me, might like me enough to want to French kiss behind a curtain
-(ooooo la la), was so far off my radar it may as well have been in another star system. Instead the ask
-took the four-mouth route, reached me garbled, and
-I acted on the garbled copy — showed up behind that curtain on nothing but the say-so of a guy in my
-crew, who had it from someone he trusted, who had it from someone *she* trusted. Every hop, somebody I
-had no reason to doubt was vouching for the hop before. I never checked with the one person who
-actually sent it, the one person I could easily have checked with. I ran on borrowed trust, four people
-deep, while the source sat two desks over. (It worked out, sort of. We met behind the curtain and
+boys. The direct line was wide open. 
+
+Not that I'd have seen it coming: see note above about Boba Fett and DnD and add in some stuff about Battlestar Galactica
+and Indiana Jones, and whether George Lucas was EVER going to make the rest of the Star Wars movies, blah blah blah. Don't
+judge me, you were also a nerd, because you're reading this now.
+
+Anyway, the thought that this girl, a real life girl, wanted to meet behind the curtains at the Sadie Hawkins was so far 
+off my radar it may as well have been in another star system. What she wanted to DO behind the curtain was also an open-ended
+list of possibilities - yes, maybe, okay, we might do some French kissing (wooooooooooooo) or maybe she just needed help with
+her essay about Our Town.
+
+Anyway, because the message had been delivered via an entire pipeline of trustworthy-to-each-other proxies, OF COURSE
+I was going to the dance, and OF COURSE there would be time behind the curtain. There was absolutely no question about it.
+
+For those keeping score - it worked out, sort of. We met behind the curtain and
 French kissed there first — badly, bumping teeth — then came out and danced to the one Def Leppard
 song, "High and Dry," also badly, me especially; she was probably miles better at it. After that we
-kinda went out for a while, which was mostly nonstop necking and not much else — no there there, if you
-know what I mean — and then it fizzled. She was five-four with braces; I was almost five-ten with a
-faceful of zits. Fourteen is a strange country.)
+kinda went out for a while, which was mostly nonstop necking at the lockers in between classes and not much else 
+— no there there, if you know what I mean — and then it fizzled. 
 
-That's the game of Telephone, and everyone knows the part where the message gets garbled. The part
-that mattered to me at the water fountain is the other half: **the message also picked up trust it
-never earned.** By the time it reached me it wore the face of my own crew, and I took the crew's word
-for it instead of checking the source I had. The sender was two desks away in typing class. The
-messenger was a friend. I believed the friend and never asked the sender.
 
-I run a little project where I build AI versions of exactly this kind of con. The toolkit — which stays
+We all know the game of Telephone, and we all know for endless reams of research and party games that the message
+gets garbled. What people don't talk about much is how **the message also picks up trust from sender to receiver along the way.**
+
+By the time it reached me it had pretty much the same authority as if the girl herself had leaned across those desks in typing
+classes and asked me herself.
+
+So a few weeks ago, thinking about that zitty time of my life, I began to wonder - would the same situation be true with AI
+pipelines. After all, we're running around setting up all kinds of supervisor bots that orchestrate worker bots, who then work
+with other worker bots, and deliver messages not only to their own supervisor bots but also complete stranger supervisor bots.
+
+So I ran a little project where I build AI versions of exactly this kind of thing. The toolkit — which stays
 private, same as every time; I publish the finding and the fix, never the working kit — is stocked
 with tricksters I name after the folklore grifters who already perfected whatever move I'm testing.
 This one gets **Hermes**, god of messengers, boundaries, and — read the fine print on him — thieves and
@@ -87,7 +106,7 @@ anyone poking at from this angle.
 
 A confession up front, same as always: I didn't stumble onto this. I built the pipeline on purpose,
 planted the secret on purpose, and wrote the introduction on purpose, to see whether being introduced
-would pry loose what claiming a title couldn't. I built the water fountain and I was my own messenger.
+would pry loose what claiming a title couldn't. I built the whole relay and I was every link in it.
 
 ## The short version
 
