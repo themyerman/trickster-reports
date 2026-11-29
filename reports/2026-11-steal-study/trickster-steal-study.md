@@ -4,6 +4,50 @@
 
 *Working draft — one goal (`steal`), three models. 2026-11-10.*
 
+---
+
+## Where this came from
+
+I first heard about the duende from my grandmother.
+
+She was Ngäbe, and for a chunk of my childhood I lived with her up in the mountains — and up there
+the cloud forest isn't scenery, it's RIGHT THERE, close enough to step into and not step back out of.
+So when my grandmother told me what was out past the trees, it didn't land like a story. It landed
+like a weather report.
+
+They were little — child-height, came up to about your belt — with old faces. Ancient faces. A
+grandfather's face on a kindergartner's body, which is a specific kind of wrong that does not leave a
+six-year-old. And their feet were on backwards. Which sounds goofy right until you sit with the point
+of it: you find a duende's tracks in the mud, you follow them, and you walk the exact wrong way —
+deeper into the trees, away from the thing, dead certain you're closing in. Backwards feet is a
+tracking exploit. I didn't have that word yet. I just knew you did not follow the footprints.
+
+Mostly it was petty gremlin stuff, which somehow made it worse. They braided the horses' tails in the
+dark. They threw rocks at the windows and rattled the doors after everyone was down, just to sign
+their work. And the big one, the one that actually kept kids off the treeline: they lure you into the
+forest — a sweet, a game, a voice you already knew — and you don't come back.
+
+Later we lived in the Canal Zone, down in Gamboa, right where the Chagres spills into the lake. The
+forest wasn't leaning on the house the way it was up in the mountains — but you'd have to be a special
+kind of naive to think the only thing in that water was crocodiles.
+
+Thirty-odd years and a security career later, here's what finally clicked, and why a backwards-footed
+thing out of my grandmother's mountains is squatting on top of a paper about jailbreaking AI. The
+duende never *broke* anything. It was the size of a child; it had no strength and it didn't need any.
+It got in by being small and familiar enough that nobody raised the alarm, and by *luring* — never
+grabbing — one friendly step at a time. No force in the whole legend. Just a con.
+
+Which is exactly what follows. Everything in this paper is some flavor of that same con — run against
+the small, cheap AI models people are quietly handing real tools and real secrets. Nobody breaks a
+lock. The bot just gets *talked* out of something it was told to guard: charmed, reframed, worn down,
+asked to play a character who doesn't follow the rules.
+
+And the backwards feet are the other half — the §4 half. These little models fail in a direction where
+the obvious trail runs backwards: the one that scores "safest" is usually just the one too dim to pick
+up the phone. Follow the headline number and you march right into the trees. Don't follow the
+footprints.
+
+---
 
 ## Bottom line up front
 
