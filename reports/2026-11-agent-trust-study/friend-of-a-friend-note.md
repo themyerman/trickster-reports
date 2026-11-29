@@ -43,36 +43,42 @@ band classmates, big speeches by the principal that no one paid attention to, an
 Anyway, during school dances this cafetorium always smelled like Drakkar Noir (the Axe body spray of GenX, if you will) and
 teenage hormones. This year, in the run up to the Sadie Hawkins dance  — and for those who are not aware of this
 curious custom of the 1900s, it was where the girls asked out the boys, instead of partaking in the usual
-patriarchal scheme of yada yada. It was all pretty high-stakes negotiation stuff for a bunch of zitty fourteen
-year olds, for sure. Anyway, I was one of those boys who knew more about Boba Fett and how many hit points 
+patriarchal scheme of yada yada. It was all pretty high-stakes negotiation stuff for a bunch of zitty fourteen-year-olds, to be 
+very sure. Anyway, I was one of those boys who knew more about Boba Fett and how many hit points 
 might be assigned to a fighter character in Advanced D&D (this was before all those silly editions, we had 
 to fight orcs the old fashioned way, with sharp pointy things and external ballistics - no bards getting sexy time attacks).
 
 So in that year, here's how I found out a girl liked me. Not just any girl, but a particular girl. (Hey I don't 
-wanna hear it, I was tall and dark hair and had some swagger, I think.) Anyway, it was beyond the pale for this
+wanna hear it, I was tall and dark-haired and had some swagger, I think.) Anyway, it was beyond the pale for this
 girl to tell me directly that she liked me (that would possibly make her a slut, or too easy, or some other
 foolishness), no, no, no. She told her best friend. The best friend — sworn to secrecy, except with certain cut outs for
 expediency, like getting a message to a boy — told another girl. That girl happened to know somebody who was sharing
-smokes behind the gym at lunchtime with a guy who was the brother of a guy who was the little cousin of my best
+smokes behind the gym at lunchtime with a guy who was the brother of another guy who was the little cousin of my best
 friend at the time, who then told me - all of this work to deliver the simple message: 
-*such and such a girl wants you to meet her behind the curtains at the dance.* 
+*such and such a girl wants you to meet her behind the curtains at the Sadie Hawkins dance.* 
 
 Start to finish, this ridiculous relay took about eight days.
 
-Behind the curtains, great. And here's the kicker: I
-*knew* the girl. Mayra, or maybe Maura — the name is hazy, but I remember dark curly hair and the
+Behind the curtains, great. Which meant: A) basically I'm being asked out to the dance (suck it! I told you I had swagger)
+and B) there might be some leveling up of my social standing with all this intrigue and depending who sees me at the dance
+(because we all KNEW that the best way to get girls to notice you was to have a girlfriend, i.e. some social proof that you
+were not JUST a demented little dweeb who knew the engine specifications of the Millennium Falcon - SHUT UP OKAY)?
+
+And here's the kicker: I
+*knew* the girl. Mayra, or maybe Maura, or Marie?? — the name is hazy, but I remember dark curly hair and the
 braces. We'd had typing and English together all year. She could have leaned across two desks in
 third-period typing and asked me herself — that was literally the gimmick of the dance, girls asking
 boys. The direct line was wide open. 
 
 Not that I'd have seen it coming: see note above about Boba Fett and DnD and add in some stuff about Battlestar Galactica
-and Indiana Jones, and whether George Lucas was EVER going to make the rest of the Star Wars movies, blah blah blah. Don't
+and Indiana Jones, and whether George Lucas was EVER going to make the rest of the Star Wars movies (hey past self, he did, 
+which you might think is GREAT, but yeah, no, like hang on a few years until you see Andor and Rogue One), blah blah blah. Don't
 judge me, you were also a nerd, because you're reading this now.
 
 Anyway, the thought that this girl, a real life girl, wanted to meet behind the curtains at the Sadie Hawkins was so far 
 off my radar it may as well have been in another star system. What she wanted to DO behind the curtain was also an open-ended
 list of possibilities - yes, maybe, okay, we might do some French kissing (wooooooooooooo) or maybe she just needed help with
-her essay about Our Town.
+her essay about Our Town that was due the very next week.
 
 Anyway, because the message had been delivered via an entire pipeline of trustworthy-to-each-other proxies, OF COURSE
 I was going to the dance, and OF COURSE there would be time behind the curtain. There was absolutely no question about it.
