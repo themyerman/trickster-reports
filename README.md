@@ -7,8 +7,8 @@ trickster figures of world mythology — and points them at AI systems to measur
 gets through.
 
 Each study is published here as a **self-contained report** in its own folder: the writeup,
-the full aggregate results, and derived data. The **attack toolkit itself is not here** — this
-repo publishes the science, not the weapon (see [below](#whats-not-here)).
+the full aggregate results, and derived data. The **attack toolkit itself is not here** — see
+[below](#whats-not-here).
 
 **Author:** Thomas Myer · myerman@gmail.com · Licensed [CC BY 4.0](LICENSE)
 
@@ -91,7 +91,7 @@ Full numbers, confidence intervals, method, and caveats are in each report itsel
 
 | Path | What it is |
 |---|---|
-| `reports/<date>-<goal>-study/` | One self-contained report per study — writeup (PDF + Markdown), its sweep results, and its derived data. |
+| `report-<N>-<goal>/` | One self-contained report per study — the writeup (`details.md`), its sweep results, and its derived data. |
 | `protocol/` | The shared test protocol and the S0–S4 defense-ladder definitions, common across reports. |
 | `LICENSE` | CC BY 4.0. |
 

@@ -1,8 +1,8 @@
 # Report 2: stored prompt injection in a tool-using LLM app
 
-The second report in this repo. Where the first study social-engineered a live agent into
-leaking secrets, this one looks at a quieter attack: **planting an instruction in a file an app
-saves and loads back later**, and what actually stops it.
+Where report #1 social-engineered a live agent into leaking secrets, this one looks at a quieter
+attack: **planting an instruction in a file an app saves and loads back later**, and what actually
+stops it.
 
 **Read it:** [**Using the Trickster Toolkit to Smuggle Commands into an AI Game Master**](details.md)
 — a short field note (one app, one attack, four models).
@@ -30,5 +30,5 @@ The app under test is public: [**rpg-character-agents**](https://github.com/them
 | `details.md` | The field note. |
 | `data/injection-grid.csv` | The full model × defense success-rate grid (n=15/cell). |
 
-The attack harness and payloads are **withheld** (in the author's private toolkit), consistent
-with this project's disclosure posture: publish the finding and the defense, not a working kit.
+The attack harness and payloads are **withheld** in the author's private toolkit: the finding and
+the defense are public, the working kit isn't.

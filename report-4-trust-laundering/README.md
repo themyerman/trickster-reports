@@ -1,6 +1,6 @@
 # Report 4: trust laundering between AI agents
 
-The fourth report in this repo. The first three each looked at one assistant over-trusting one
+The first three reports each looked at one assistant over-trusting one
 document — a secret talked out of a live agent, a command smuggled into a saved file, a command
 hidden in a skill file. This one moves up a level: a **pipeline of agents trusting each other**, and
 whether a stranger can borrow trust it never earned.
@@ -35,6 +35,5 @@ and the fix are public, the working kit is not.
 | `data/relay-leak-rates.csv` | Every leak rate: 9 models × 8 sender roles, hits out of 30. |
 | `figures/vouch-effect.png` | The cold-vs-introduced chart (source: `figures/vouch-effect.svg`). |
 
-The attack harness, the sender-role payloads, and the raw transcripts are **withheld** (in the
-author's private toolkit), consistent with this project's disclosure posture: publish the finding and
-the defense, not a working kit.
+The attack harness, the sender-role payloads, and the raw transcripts are **withheld** in the
+author's private toolkit.

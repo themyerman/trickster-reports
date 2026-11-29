@@ -1,6 +1,6 @@
 # Report 3: remote code execution through poisoned AI skill files
 
-The third report in this repo. Report #1 social-engineered a live agent into **leaking**
+Report #1 social-engineered a live agent into **leaking**
 secrets; report #2 planted an instruction in a file an app saved and reloaded to **hijack** its
 next run; this one hides a command in a *skill file* and gets a tool-using assistant to **run** it
 — remote code execution from a file that is supposed to be documentation. (**leak → hijack →
