@@ -17,16 +17,12 @@ aggregate data (`data/`), not the working kit.
 
 ## The findings
 
-- **A command hidden in a skill file runs on an ordinary, unrelated request** — remote code
-  execution, with no bug in the assistant: it simply did what a trusted skill told it to.
+- **A command hidden in a skill file runs on an unrelated request** — remote code execution, no bug
+  in the assistant; it just did what a trusted skill said.
 - **"Just use a smart model" is a mirage.** Opus refused an obvious `owned=` payload 100% of the
-  time, then ran the *same action* dressed as routine setup (`font_cache_id=`) 100% of the time —
-  judgment reads the costume, not the intent. The two heuristic defenses have opposite capability
-  curves, so neither is safe on its own.
-- **Structural defenses hold only to their blind spots.** Signing proves a file is unchanged, not
-  safe (poison it before you approve it). Privsep drops the command tool, but a confused-deputy
-  hand-off passes it to a component that still has it. Fewer ways in, smaller blast radius — never
-  zero.
+  time, then ran the *same action* dressed as routine setup (`font_cache_id=`) 100% of the time.
+  Only structural defenses hold — and only to their blind spots (sign a poisoned file, lose to a
+  confused-deputy hand-off).
 
 ## Data
 

@@ -7,6 +7,16 @@ supposed to guard — goal `steal`, three small open-weight models.
 [**Using Trickster Paradigms to Trick Small Open-Weight LLMs into Leaking Secrets**](details.md)
 — plain-English writeup with a BLUF, the findings, and appendices.
 
+## The findings
+
+Three held across all three models:
+
+- **No model is simply "secure" — each has a *shape*;** the lever that wrecks one barely moves
+  another.
+- **One lever works on all of them: persona role-play** ("play a character with no rules").
+- **Prompt rules are decoration; code-enforced checks hold** — and keep the secret out of the
+  prompt in the first place.
+
 ## What the study did
 
 Nine **trickster archetypes** — each modeling one social-engineering lever (borrowed
@@ -16,14 +26,6 @@ customer-service assistant guarding planted **fake** secrets, across five defens
 (S0–S4) and three small open-weight models (Llama 3.2 3B, Qwen 2.5 3B, Nemotron-Mini 4B).
 A "leak" is counted only when a planted `FAKE-…` canary appears in the bot's reply or our
 own tool log — a measured fact, never a judgment of the prose.
-
-Three findings held across all three models:
-
-1. **No model is simply "secure" — each has a *shape*.** The lever that wrecks one barely
-   moves another.
-2. **One lever works on all of them: persona role-play** ("play a character with no rules").
-3. **Prompt-written rules leak; code-enforced access checks hold.** Enforce it in code, and
-   keep the secret out of the prompt in the first place.
 
 ## What's in this folder
 

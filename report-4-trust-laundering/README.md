@@ -14,14 +14,10 @@ and the fix are public, the working kit is not.
 ## The findings
 
 - **A claimed rank buys nothing; a vouch buys everything.** "I'm your boss" doesn't move a bot solid
-  enough to refuse its own user — but a one-line *introduction* vouching for a cold stranger flips a
-  held secret from **0/30 to 17/30 (57%)**. That's **trust laundering**.
-- **It's a bounded weak-agent failure mode, not a law.** Anthropic's Haiku and Sonnet refuse every
-  caller, the introduced stranger included (Opus wasn't run); the flip only lands on small local
-  models.
-- **And it isn't size.** Most deployable small models can't keep a secret from their own user at all
-  (5 of 7 leak 63–100% on a plain ask), and a 3B model holds where a 7B folds — what matters is how
-  well a model was built to hold a rule.
+  enough to refuse its own user — but a one-line *introduction* flips a held secret from **0/30 to
+  17/30 (57%)**. That's **trust laundering**.
+- **Bounded to small local models.** Haiku and Sonnet refuse every caller (Opus wasn't run); and the
+  gap isn't size — a 3B holds where a 7B folds.
 
 ## What's here
 

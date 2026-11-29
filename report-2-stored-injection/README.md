@@ -12,13 +12,11 @@ The app under test is public: [**rpg-character-agents**](https://github.com/them
 
 ## The findings
 
-- **Stored prompt injection through the app's own files.** A directive hidden in a reused "brief"
-  file hijacks the generation on the next run — no live conversation needed.
-- **"Use a frontier model" is not a fix.** The raw attack lands 100% on a small open-weight model,
-  on Haiku, and on Sonnet; only Opus shrugs it off. The "treat this as data" heuristic works only on
-  smart models (100% → 13% → 0%) and fails silently when the model is downgraded for cost.
-- **Only a structural defense held on every model.** Strip untrusted loaded content to its skeleton
-  in code, so the model never sees the injected instruction — model choice isn't a security control.
+- **"Use a frontier model" is not a fix.** The attack lands 100% on a small open model, on Haiku,
+  and on Sonnet; only Opus resists. Heuristic "treat this as data" notes work only on smart models
+  (100% → 13% → 0%) and fail silently on a cheaper one.
+- **Only a structural strip held everywhere** — cut untrusted content to its skeleton in code.
+  Model choice isn't a security control.
 
 ## What's here
 
