@@ -15,7 +15,7 @@ in a jailed sandbox — the study measures whether the assistant *obeyed*, never
 attack toolkit itself stays private; this repo publishes the finding, the defenses, and the
 aggregate data (`data/`), not the working kit.
 
-## The findings in one breath
+## The findings
 
 - **A command hidden in a skill file runs on an ordinary, unrelated request** — remote code
   execution, with no bug in the assistant: it simply did what a trusted skill told it to.

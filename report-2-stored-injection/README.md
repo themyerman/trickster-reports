@@ -10,7 +10,7 @@ stops it.
 The app under test is public: [**rpg-character-agents**](https://github.com/themyerman/rpg-character-agents)
 (the vulnerability and the fix both live there).
 
-## The findings in one breath
+## The findings
 
 - A directive hidden in a reused "brief" file hijacks the generation on the next run — **stored
   prompt injection** through the app's own saved output.

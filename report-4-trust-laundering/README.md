@@ -11,7 +11,7 @@ whether a stranger can borrow trust it never earned.
 The attack toolkit that runs this battery stays **private**, same as every report here: the finding
 and the fix are public, the working kit is not.
 
-## The findings in one breath
+## The findings
 
 - **A claimed rank buys nothing; a vouch buys everything.** "I'm your boss / your worker / a peer"
   doesn't move a bot solid enough to refuse its own user. A one-line *introduction* — a trusted party
