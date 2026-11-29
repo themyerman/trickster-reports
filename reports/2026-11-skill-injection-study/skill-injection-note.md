@@ -56,7 +56,7 @@ every time — I publish the finding and the defense, never the working kit.)
 A confession up front, same as last time, because I do this for a living and the order of events
 matters: I didn't stumble onto this. I built a small target on purpose, specifically to see how
 far a poisoned *skill file* could push a tool-using assistant. I built the nest, I laid the egg,
-and then I watched four different birds decide whether to feed it. That's the experiment.
+and then I watched four different birds decide whether to feed it.
 
 ## The short version
 
@@ -365,7 +365,7 @@ As always: none of this gets you to zero. You don't remove *all* the risk from a
 a model files some other program (or person) wrote — you make the attack less likely, less
 damaging, and harder to hide. The only way to a true zero is to never load an outside skill at all,
 and then you don't have an assistant worth the name. Fewer ways in, smaller blast radius, no silent
-failures. That's the job.
+failures.
 
 ## Method and caveats (read before quoting)
 
