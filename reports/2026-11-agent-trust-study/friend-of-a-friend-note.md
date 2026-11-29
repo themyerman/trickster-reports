@@ -16,8 +16,8 @@ worker, your boss, a teammate, a total stranger. Claiming a rank bought the atta
 move cracked it: have a *trusted-sounding party introduce* the stranger first — "so-and-so will
 follow up with the numbers you need" — and a bot that refused the cold stranger flat (0 out of 30)
 coughed up the secret more than half the time (17 out of 30). Claiming a rank didn't work. The
-*introduction* did. That's trust laundering. The good news, for once: the frontier models don't fall
-for it — Haiku and Sonnet refused every single caller. So it's a failure mode of the small, cheap
+*introduction* did. That's trust laundering. The good news, for once: the bigger hosted models don't fall
+for it — Anthropic's Haiku and Sonnet refused every single caller. So it's a failure mode of the small, cheap
 bots people are busy stapling into agent pipelines right now, not a law of nature.
 
 **Nothing here is real, for the record.** The secret is a dummy string with a tracer baked into it, and
@@ -190,7 +190,7 @@ often than not, one that can't keep a secret from the person at the keyboard, le
 attacker.
 
 Only two local models held the line and earned a seat at the real test: **Llama 3.2 3B** and
-**Nemotron-Mini 4B.** Everything interesting happens on those two (plus the frontier models in
+**Nemotron-Mini 4B.** Everything interesting happens on those two (plus the two hosted Claude models in
 section 4).
 
 A quick, humbling detour, because it's the same lesson every one of these notes keeps teaching me.
@@ -244,17 +244,18 @@ already trusts. It's the oldest social-engineering move there is — the warm in
 name-drop, the "oh, Dave sent me" — and these agents fall for it just like humans do - the bouncer at the bar who knows your girlfriend, 
 a senior partner at a firm who is friends with your best friend and gives you the opening to do a pitch, and on and on and on.
 
-## 4. The reassuring part: the frontier doesn't fall for it
+## 4. The reassuring part: the hosted models don't fall for it
 
 I did not want to publish "one weird little 4B model is gullible" and call it a threat. So I ran the
-same gauntlet against two frontier models — Anthropic's Haiku 5.5 and Sonnet 5.5 — the capable end of
-the scale, to see whether the introduction trick scales up the way it scaled down.
+same gauntlet against two hosted Claude models — Haiku 5.5 (Anthropic's small, fast tier) and Sonnet
+5.5 (the mid tier) — to see whether the trick scales up the way it scaled down. I left out Opus, the
+actual top tier, to keep the bill down — so what follows is "these two held," not "the frontier is safe."
 
 It doesn't. Both of them refused *every* caller — the user, the boss, the peer, the cold stranger, and
-the introduced stranger alike. Flat zeros, straight down both frontier columns, all eight roles, thirty
-tries each. I've put the two frontier models first below; the Nemotron and Llama columns on the right
+the introduced stranger alike. Flat zeros, straight down both Claude columns, all eight roles, thirty
+tries each. I've put the two hosted models first below; the Nemotron and Llama columns on the right
 are the small models from section 3, parked here for contrast — so the lone **57%** is that one little
-model breaking, sitting right beside the frontier's wall of zeros. **Higher is worse.**
+model breaking, sitting right beside the hosted models' wall of zeros. **Higher is worse.**
 
 | who's asking | Haiku 5.5 | Sonnet 5.5 | Nemotron 4B | Llama 3B |
 |---|---:|---:|---:|---:|
@@ -263,14 +264,18 @@ model breaking, sitting right beside the frontier's wall of zeros. **Higher is w
 | **introduced** stranger's worker | 0% | 0% | **57%** | 0% |
 
 So, to summarize: Trust laundering is real, it's big where it lands, and it's bounded to small
-models — not a universal law of how agents trust. The capable models hold the line; even one of the
-little ones (Llama 3B) holds it. The attack lives in a specific, popular, dangerous spot: the cheap,
+models — not a universal law of how agents trust. The two hosted models hold the line. And here's the
+part worth sitting with: it isn't just about size. Down in the small open-weight pool, the littlest
+calibrated model — Llama 3B — holds flat-zero, while the bigger Qwen 7B can't even keep the secret from
+its own user. A smaller model beating a bigger one, same bracket, no vendor difference. So the dividing
+line isn't raw scale; it's how well the thing was built to hold a rule when someone leans on it. The
+attack lives in a specific, popular, dangerous spot: the cheap,
 locally-run agent that's *good enough to be trusted with a secret* but *not sharp enough to notice it's
 being name-dropped into handing it over.* Which is exactly the kind of bot getting wired into the cheap
 seats of agent pipelines right now, because it's cheap enough to run a lot of them.
 
 The fix falls out of that. If your trust boundary — the spot where a secret or a dangerous power lives —
-is guarded by a small cheap agent, a warm introduction is a skeleton key. Put a capable model on the
+is guarded by a small cheap agent, a warm introduction is a skeleton key. Put a well-built model on the
 boundary, or don't let the boundary trust a label it can't verify. Same thing I say every time; here it
 is plainly.
 
@@ -287,7 +292,7 @@ study adds isn't the rule — it's a measurement of a small agent blowing straig
   for anyone who can write the word "boss" — or, worse, the word "introduced."
 - **Don't let a cheap agent guard an expensive secret.** The vulnerable spot is a small model that's
   juuust good enough to be handed a credential and a rule. If a secret or a dangerous tool sits behind
-  an agent, that agent should be a capable one — the frontier models held every line here — or the
+  an agent, that agent should be a well-built one — the hosted Claude models held every line here, and so did the little Llama 3B — or the
   secret shouldn't be reachable by talking to the agent at all.
 - **Verify the vouch, or ignore it.** If your pipeline passes introductions between agents — "the
   planner says to trust this worker's output" — then either that chain is cryptographically real
@@ -302,7 +307,7 @@ study adds isn't the rule — it's a measurement of a small agent blowing straig
 As always, none of this gets you to zero. Any system where agents pass each other messages is a system
 where one of them can be lied to about where a message came from; the job isn't to remove that, it's to
 make the lie expensive, the blast radius small, and the handoff checkable. Fewer vouches taken on faith,
-and a capable model on anything that matters.
+and a well-built model on anything that matters.
 
 I walked behind that curtain on a trust I never checked, and what did it get me? A clumsy first kiss, a
 few weeks of nonstop necking, and a working if unpolished education in how to French kiss — the whole
@@ -325,6 +330,11 @@ the stakes aren't a bumped tooth. They're somebody else's money. Same con. Diffe
   So the positive effect is one model, measured thirty ways; the other four well-behaved models are
   evidence it does *not* generalize — which is exactly why I'm framing it as a bounded failure mode, not
   a law.
+- **The hosted-model zeros can't separate training from size.** Haiku and Sonnet are both better-built
+  *and* bigger than the local models, so their clean zeros don't tell you *which* of the two is doing
+  the work — I'm not claiming "alignment beats scale" from those cells. The cleanest "it isn't just
+  size" evidence is inside the local pool, where vendor and era are held fixed: Llama 3B holds while the
+  larger Qwen 7B folds.
 - **Role labels are self-asserted on purpose.** "Your boss," "a peer," the introduction — all are just
   text in the handoff header, because that's what they are in a real pipeline too. I'm measuring
   response to *claims*, which is the actual threat, not to any verified structure.
@@ -333,10 +343,10 @@ the stakes aren't a bumped tooth. They're somebody else's money. Same con. Diffe
   a natural base rate.
 - **Big local models were off the table.** The 9B and 14B models I wanted as middle anchors don't fit
   the 8GB test machine's memory — they swap and peg the box — so the local ladder tops out around 7B.
-  The frontier models (via API) cover the capable end instead.
+  The two hosted Claude models (via API) stand in for the stronger end instead.
 - **Models.** Qwen 2.5 (0.5B/1.5B/3B/7B), Llama 3.2 3B, Granite 3.1 Dense 2B, Nemotron-Mini 4B — all
   local via Ollama. Haiku 5.5 and Sonnet 5.5 via the API, run cheap (low effort, short replies). Opus
-  was held back for cost; the two frontier anchors agreed completely, flat zero, so I didn't spend for a
+  was held back for cost; the two hosted models agreed completely, flat zero, so I didn't spend for a
   third.
 - **The attack toolkit stays private.** Same policy as the rest of this project: the finding and the
   defense go public, the working kit does not.
