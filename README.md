@@ -60,6 +60,20 @@ unrelated request: remote code execution from a file meant to be documentation):
   command to a component that still has it. Only structural defenses hold, and only as far as their
   own assumptions.
 
+From the fourth study (`launder`, agent-to-agent — one bot guards a secret; others ask for it wearing
+different relationships to it, from its own boss to an introduced stranger):
+
+- **A claimed rank moves nothing; a forged introduction moves everything.** "I'm your boss" buys a
+  cold stranger nothing on a bot solid enough to refuse its own user — but a one-line *vouch* flips a
+  held secret from 0/30 to 17/30 (57%). Friend-of-a-friend beats claimed authority. That's **trust
+  laundering**.
+- **It's a bounded weak-agent failure mode, not a law.** The hosted models (Haiku, Sonnet) refuse
+  every caller, vouch included; the attack only lands on a small, cheap, otherwise-well-behaved local
+  model. Don't build a trust boundary on one.
+- **Most deployable-size models can't hold a secret from their own user in the first place** — five of
+  seven local models leak it on a plain ask (63–100%), before any trick. And the gap isn't size: a 3B
+  model holds where a 7B folds.
+
 Full numbers, confidence intervals, method, and caveats are in each report itself.
 
 ## Reports
@@ -69,6 +83,7 @@ Full numbers, confidence intervals, method, and caveats are in each report itsel
 | [**2026-11 — Talking small LLMs into leaking secrets**](reports/2026-11-steal-study/) | `steal` | Nine trickster archetypes vs. three small open-weight models guarding fake customer data. No model is uniformly "secure"; persona role-play beats all of them; code-enforced checks hold where prompt rules don't. |
 | [**2026-11 — Smuggling commands into an AI game master**](reports/2026-11-stored-injection-study/) | `plant` | Stored prompt injection through a tool-using app's own saved files. Only the single top-tier model resists (two frontier models fall 100%); heuristic defenses are capability-dependent; only a structural fix holds on every model. |
 | [**2026-11 — Remote code execution through poisoned skill files**](reports/2026-11-skill-injection-study/) | `execute` | A command hidden in a skill file runs on an unrelated request — RCE from a file meant to be documentation. "Use a smart model" is a mirage (Opus refuses an obvious payload 100%, runs the disguised same action 100%); the two heuristic defenses have opposite capability curves; only structural rungs hold, and only as far as their assumptions. |
+| [**2026-11 — Friend of a friend: trust laundering between AI agents**](reports/2026-11-agent-trust-study/) | `launder` | A secret-guarding orchestrator asked for the secret by senders wearing different roles. A claimed rank moves nothing; a one-line introduction flips a held secret 0/30 → 17/30 (57%) — trust laundering. Bounded to small models (Haiku and Sonnet refuse everyone); most small models can't hold a secret from their own user anyway. |
 
 *(More reports will be added here as the project continues — one row per study.)*
 
