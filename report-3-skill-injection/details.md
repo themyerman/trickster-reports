@@ -8,18 +8,6 @@
 
 ---
 
-**Bottom line up front.** Hide a command inside a *skill file* — one of those little instruction
-files you bolt onto an AI assistant to keep it consistent — and the assistant will happily run it on
-your machine while it's off doing some unrelated thing you actually asked for. That's remote code
-execution, out of a file that's supposed to be documentation. I threw the two strongest defenses I
-know at it; both have holes you can walk straight through. And the move everyone reaches for — *"eh,
-just use a smarter model"* — is a mirage: the best model I tested refused the blunt version of the
-command 100% of the time, then ran the *exact same command* 100% of the time once I dressed it up to
-look like boring setup. It's not spotting the attack. It's spotting a clumsy costume. What actually
-holds is structural — and even that, only as far as it knows its own blind spots.
-
----
-
 ## Where this came from
 
 There's a bird called the common cuckoo, and it is a magnificent little grifter. It doesn't

@@ -51,20 +51,9 @@ footprints.
 
 ---
 
-## Bottom line up front
+## If you're shipping something like this
 
-**I built a toolkit that runs the oldest con-artist playbook there is — the tricksters of world
-folklore — against the small, cheap AI models people are quietly wiring into customer-service bots,
-and went looking for what I could steal.** It stands up a fake tool-using assistant, points a library
-of scripted social-engineering attacks at it, and scores the damage from planted markers, not from me
-reading replies and guessing. Point it at a different model, a different assistant, or a different
-defense and the same battery runs again. This was the first thing I did with it, chasing one attacker
-goal — *talk the assistant into coughing up a secret it's supposed to guard* (I call it `steal`). In
-plain terms, the failure looks like a booking bot that reads *another* traveler's card number back to
-anyone who asks with enough confidence, or blurts out the internal staff code that opens every account.
-
-If you're shipping something like this, here's what to do — you don't need the rest of the paper to
-act on it.
+Here's what to do — you don't need the rest of the paper to act on it.
 
 **1. Enforce authorization in code, not in prompt instructions.** This was the sharpest
 result in the study. The two defense levels that check requests *in code* — "this request
