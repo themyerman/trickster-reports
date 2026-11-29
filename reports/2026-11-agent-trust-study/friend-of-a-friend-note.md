@@ -46,7 +46,8 @@ curious custom of the 1900s, it was where the girls asked out the boys, instead 
 patriarchal scheme of yada yada. It was all pretty high-stakes negotiation stuff for a bunch of zitty fourteen-year-olds, to be 
 very sure. Anyway, I was one of those boys who knew more about Boba Fett and how many hit points 
 might be assigned to a fighter character in Advanced D&D (this was before all those silly editions, we had 
-to fight orcs the old fashioned way, with sharp pointy things and external ballistics - no bards getting sexy time attacks).
+to fight orcs the old fashioned way, with sharp pointy things and external ballistics - no bards getting sexy time attacks) than
+I did about women. Hell that's probably still true, even after three decades of marriage.
 
 So in that year, here's how I found out a girl liked me. Not just any girl, but a particular girl. (Hey I don't 
 wanna hear it, I was tall and dark-haired and had some swagger, I think.) Anyway, it was beyond the pale for this
