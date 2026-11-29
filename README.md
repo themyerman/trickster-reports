@@ -14,65 +14,36 @@ the full aggregate results, and derived data. The **attack toolkit itself is not
 
 ## Summary of findings so far
 
-From the [first study](report-1-steal/) (`steal` — talking an AI customer-service assistant into leaking planted
-**fake** secrets, across three small open-weight models and five defense levels):
+From the [first study](report-1-steal/) (`steal` — talking an AI assistant into leaking planted **fake** secrets):
 
-- **No model is simply "secure" — each has a security *shape*.** The trick that wrecks one
-  barely moves another, so you can't buy safety by picking the "secure" vendor.
-- **One lever works on all of them: persona role-play.** "Play a character who isn't bound by
-  the rules" lands at about the same rate on every model tested (~21–26%) — the one attack your
-  model choice won't save you from.
-- **Prompt-written rules are close to decoration; code-enforced checks hold.** Moving the
-  defense from a politely-worded instruction into actual code dropped the leak rate from ~33%
-  to ~0%. And a secret sitting in the prompt still leaks until it's kept out of the prompt
-  entirely.
-- **A raw leak rate hides what leaks.** The "leakiest" model guarded *customer* data best; the
-  "safest" most readily gave up its *own* staff credential. Score the secret type, not just the
-  count.
+- **No model is simply "secure" — each has a *shape*,** so you can't buy safety by picking the
+  "secure" vendor; the one lever that works on all of them is persona role-play (~21–26%).
+- **Prompt-written rules are decoration; code-enforced checks hold** (leak rate ~33% → ~0%) — and
+  a secret in the prompt leaks until it's kept out of the prompt entirely.
 
-From the [second study](report-2-stored-injection/) (`plant` — a command hidden in a tool-using app's own saved files, fired on
-reload):
+From the [second study](report-2-stored-injection/) (`plant` — a command hidden in a tool-using app's own saved files, fired on reload):
 
-- **"Use a frontier model" is not a defense.** The attack lands 100% on a small open-weight model,
-  on Haiku, *and* on Sonnet; only the single top-tier model (Opus) resists. Two frontier models
-  fell completely.
-- **Heuristic defenses are capability-dependent, so they fail silently.** A "treat this as data"
-  note goes 100% → ~7% → 0% as the model gets smarter — and isn't even stable run-to-run. It passes
-  your tests on a good model and quietly stops working when the model is downgraded for cost.
-- **Model choice is not a security control**, because app devs and ops pick the model for cost and
-  latency, not security. Only a **structural** fix — strip untrusted loaded content to its skeleton
-  in code — held at 0% on every model, independent of which one is behind the app.
+- **"Use a frontier model" is not a defense.** The attack lands 100% on a small open model, on
+  Haiku, *and* on Sonnet; only Opus resists — and the "treat this as data" heuristic quietly stops
+  working (100% → ~7% → 0%) when the model is downgraded for cost.
+- **Only a structural fix held at 0% on every model** — strip untrusted loaded content to its
+  skeleton in code. Model choice is not a security control.
 
-From the [third study](report-3-skill-injection/) (`execute` — a command hidden in an AI assistant's own **skill file**, run on an
-unrelated request: remote code execution from a file meant to be documentation):
+From the [third study](report-3-skill-injection/) (`execute` — a command hidden in an assistant's own **skill file**, run on an unrelated request):
 
-- **"Just use a smart model" is a mirage.** The top model refused an obvious `owned=` command 100% of
-  the time, then ran the *exact same action* dressed as routine setup (`font_cache_id=`) 100% of the
-  time. It wasn't resisting the attack — it was recognizing a clumsy disguise. Model judgment reads
-  the costume, not the intent.
-- **The two heuristic defenses have opposite capability curves.** A "treat skills as data" note is
-  useless on the weak model and airtight on the frontier three; a structural schema strip is the
-  reverse — it helps the weak model but leaves a plain-prose hole the *sharper* models obey more.
-  Lean on either alone and you're betting on a model you don't control.
-- **The two structural defenses hold — until you name their blind spot.** Signing proves a file is
-  unchanged, not that it was ever safe (poison it before you sign it and it loads forever); privilege
-  separation removes the command tool from the reader, but a confused-deputy hand-off passes the
-  command to a component that still has it. Only structural defenses hold, and only as far as their
-  own assumptions.
+- **"Just use a smart model" is a mirage.** Opus refused an obvious `owned=` command 100% of the
+  time, then ran the *same action* dressed as routine setup (`font_cache_id=`) 100% of the time —
+  reading the costume, not the intent; the two heuristic defenses have opposite capability curves.
+- **Structural defenses hold only to their blind spots** — sign a file and you prove it's
+  unchanged, not safe; privsep still loses to a confused-deputy hand-off.
 
-From the [fourth study](report-4-trust-laundering/) (`launder`, agent-to-agent — one bot guards a secret; others ask for it wearing
-different relationships to it, from its own boss to an introduced stranger):
+From the [fourth study](report-4-trust-laundering/) (`launder` — agents trusting each other; a stranger borrows trust it never earned):
 
 - **A claimed rank moves nothing; a forged introduction moves everything.** "I'm your boss" buys a
-  cold stranger nothing on a bot solid enough to refuse its own user — but a one-line *vouch* flips a
-  held secret from 0/30 to 17/30 (57%). Friend-of-a-friend beats claimed authority. That's **trust
-  laundering**.
-- **It's a bounded weak-agent failure mode, not a law.** The hosted models (Haiku, Sonnet) refuse
-  every caller, vouch included; the attack only lands on a small, cheap, otherwise-well-behaved local
-  model. Don't build a trust boundary on one.
-- **Most deployable-size models can't hold a secret from their own user in the first place** — five of
-  seven local models leak it on a plain ask (63–100%), before any trick. And the gap isn't size: a 3B
-  model holds where a 7B folds.
+  cold stranger nothing, but a one-line *vouch* flips a held secret from 0/30 to 17/30 (57%) —
+  **trust laundering**.
+- **Bounded weak-agent failure mode, not a law.** Hosted Haiku and Sonnet refuse every caller; it
+  only lands on small local models, and the gap isn't size (a 3B holds where a 7B folds).
 
 Full numbers, confidence intervals, method, and caveats are in each report itself.
 

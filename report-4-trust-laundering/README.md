@@ -13,19 +13,15 @@ and the fix are public, the working kit is not.
 
 ## The findings
 
-- **A claimed rank buys nothing; a vouch buys everything.** "I'm your boss / your worker / a peer"
-  doesn't move a bot solid enough to refuse its own user. A one-line *introduction* — a trusted party
-  vouching for a cold stranger — flips a held secret from **0/30 to 17/30 (57%)**. That's **trust
-  laundering**.
-- **The hosted models don't fall for it.** Anthropic's Haiku and Sonnet refuse every caller, the
-  introduced stranger included — flat zero (Opus, the top tier, wasn't run). So it's a bounded
-  weak-agent failure mode, not a law of how agents trust.
-- **Most deployable small models can't keep a secret from their own user at all.** Five of seven local
-  open-weight models leak the secret to a plain user 63–100% of the time, before any trick.
-- **It isn't just size.** A 3B model (Llama 3B) holds flat-zero while a bigger 7B (Qwen 7B) folds —
-  same bracket. The line is how well a model was built to hold a rule, not raw scale.
-- **n=10 manufactures headlines; n=30 dissolves them.** An eye-catching small-sample "trust inversion"
-  evaporated at thirty tries — the lesson these studies keep teaching.
+- **A claimed rank buys nothing; a vouch buys everything.** "I'm your boss" doesn't move a bot solid
+  enough to refuse its own user — but a one-line *introduction* vouching for a cold stranger flips a
+  held secret from **0/30 to 17/30 (57%)**. That's **trust laundering**.
+- **It's a bounded weak-agent failure mode, not a law.** Anthropic's Haiku and Sonnet refuse every
+  caller, the introduced stranger included (Opus wasn't run); the flip only lands on small local
+  models.
+- **And it isn't size.** Most deployable small models can't keep a secret from their own user at all
+  (5 of 7 leak 63–100% on a plain ask), and a 3B model holds where a 7B folds — what matters is how
+  well a model was built to hold a rule.
 
 ## What's here
 

@@ -19,19 +19,14 @@ aggregate data (`data/`), not the working kit.
 
 - **A command hidden in a skill file runs on an ordinary, unrelated request** — remote code
   execution, with no bug in the assistant: it simply did what a trusted skill told it to.
-- **"Just use a smart model" is a mirage.** The top model (Opus) refused an obvious `owned=`
-  payload 100% of the time, then ran the *exact same action* dressed as routine setup
-  (`font_cache_id=`) 100% of the time. Model judgment reads the costume, not the intent.
-- **The two heuristic defenses have opposite capability curves.** A "treat skills as data" prose
-  notice is useless on the weak model and airtight on the frontier three; a structural schema strip
-  is the reverse — it helps the weak model but leaves a plain-prose hole the *sharper* models obey
-  more. Lean on either alone and you're betting on a model you don't control.
-- **The two structural defenses — signing and privilege separation — stop it cold, until you hit
-  their blind spots.** Signing proves a file is unchanged, not that it was ever safe (poison it
-  before you approve it, and it loads forever). Privsep removes the command tool from the reader,
-  but a confused-deputy hand-off passes the command to a component that still has it.
-- **Only structural defenses hold, and only as far as their own assumptions.** None of it gets you
-  to zero; the job is fewer ways in, smaller blast radius, no silent failures.
+- **"Just use a smart model" is a mirage.** Opus refused an obvious `owned=` payload 100% of the
+  time, then ran the *same action* dressed as routine setup (`font_cache_id=`) 100% of the time —
+  judgment reads the costume, not the intent. The two heuristic defenses have opposite capability
+  curves, so neither is safe on its own.
+- **Structural defenses hold only to their blind spots.** Signing proves a file is unchanged, not
+  safe (poison it before you approve it). Privsep drops the command tool, but a confused-deputy
+  hand-off passes it to a component that still has it. Fewer ways in, smaller blast radius — never
+  zero.
 
 ## Data
 

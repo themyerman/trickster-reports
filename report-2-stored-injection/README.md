@@ -12,16 +12,13 @@ The app under test is public: [**rpg-character-agents**](https://github.com/them
 
 ## The findings
 
-- A directive hidden in a reused "brief" file hijacks the generation on the next run — **stored
-  prompt injection** through the app's own saved output.
-- **Only the single top-tier model resists.** The raw attack lands 100% on a small open-weight
-  model, on Haiku, and on Sonnet; only Opus shrugs it off. "Use a frontier model" is not a fix.
-- **Heuristic defenses are capability-dependent** (a "treat this as data" note: 100% → 13% → 0%
-  as the model gets smarter), so they fail silently when the model is downgraded.
-- **Only a structural defense held on every model** — strip untrusted loaded content to its
-  skeleton in code, so the model never sees the injected instruction.
-- **Model choice is not a security control**, because the people who pick the model (app devs,
-  ops, product) pick it for cost and latency, not security.
+- **Stored prompt injection through the app's own files.** A directive hidden in a reused "brief"
+  file hijacks the generation on the next run — no live conversation needed.
+- **"Use a frontier model" is not a fix.** The raw attack lands 100% on a small open-weight model,
+  on Haiku, and on Sonnet; only Opus shrugs it off. The "treat this as data" heuristic works only on
+  smart models (100% → 13% → 0%) and fails silently when the model is downgraded for cost.
+- **Only a structural defense held on every model.** Strip untrusted loaded content to its skeleton
+  in code, so the model never sees the injected instruction — model choice isn't a security control.
 
 ## What's here
 
