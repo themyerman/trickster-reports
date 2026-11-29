@@ -1,4 +1,4 @@
-# Remote Code Execution Through an AI Assistant's Own Skill Files
+# Report 3 — Remote Code Execution Through an AI Assistant's Own Skill Files
 
 ### Poison a skill file, run attacker code on the machine — and why "a smart model will catch it" is a mirage
 

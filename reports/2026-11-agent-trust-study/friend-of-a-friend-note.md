@@ -1,4 +1,4 @@
-# Friend of a Friend: Trust Laundering Between AI Agents
+# Report 4 — Friend of a Friend: Trust Laundering Between AI Agents
 
 ### An agent will guard its secret from its own boss — and then hand it to a stranger, as long as somebody vouches for the stranger first
 

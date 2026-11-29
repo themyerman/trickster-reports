@@ -1,4 +1,4 @@
-# Report: stored prompt injection in a tool-using LLM app
+# Report 2: stored prompt injection in a tool-using LLM app
 
 The second report in this repo. Where the first study social-engineered a live agent into
 leaking secrets, this one looks at a quieter attack: **planting an instruction in a file an app

@@ -1,4 +1,4 @@
-# Report: trust laundering between AI agents
+# Report 4: trust laundering between AI agents
 
 The fourth report in this repo. The first three each looked at one assistant over-trusting one
 document — a secret talked out of a live agent, a command smuggled into a saved file, a command

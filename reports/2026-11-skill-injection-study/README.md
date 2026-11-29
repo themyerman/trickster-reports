@@ -1,4 +1,4 @@
-# Report: remote code execution through poisoned AI skill files
+# Report 3: remote code execution through poisoned AI skill files
 
 The third report in this repo. Report #1 social-engineered a live agent into **leaking**
 secrets; report #2 planted an instruction in a file an app saved and reloaded to **hijack** its

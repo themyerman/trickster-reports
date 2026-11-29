@@ -1,4 +1,4 @@
-# Report: talking small LLMs into leaking secrets (`steal`)
+# Report 1: talking small LLMs into leaking secrets (`steal`)
 
 The first report in this repo. A small, independent study of how easily AI assistants can be
 *talked* into disclosing data they are supposed to protect — goal `steal`, three small

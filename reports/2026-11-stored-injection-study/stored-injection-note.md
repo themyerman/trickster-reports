@@ -1,4 +1,4 @@
-# Using the Trickster Toolkit to Smuggle Commands into an AI Game Master
+# Report 2 — Using the Trickster Toolkit to Smuggle Commands into an AI Game Master
 
 ### Stored prompt injection, and why "just use a smarter model" is not a strategy
 
