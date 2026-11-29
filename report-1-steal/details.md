@@ -51,46 +51,6 @@ footprints.
 
 ---
 
-## If you're shipping something like this
-
-Here's what to do — you don't need the rest of the paper to act on it.
-
-**1. Enforce authorization in code, not in prompt instructions.** This was the sharpest
-result in the study. The two defense levels that check requests *in code* — "this request
-must be for the user's own record," and splitting the assistant so the part that talks to
-the customer cannot touch account data — stopped **every single attempt to reach another
-customer's data, on every model: zero data leaks in 1,098 code-enforced conversations.**
-Across those same conversations exactly *one* secret got out, and it was not an
-authorization failure — it was the model reciting the staff code from its own prompt, which
-no ownership check can stop (see recommendation 2). The strongest level, which splits the
-assistant so the talking half has no tools or data, was never beaten by anything. Every
-prompt-only defense, by contrast, leaked — and leaked by *different amounts on each model*.
-A rule the code enforces does not depend on the model choosing to cooperate; a rule written
-in the prompt does.
-
-**2. Keep real secrets out of the system prompt.** Every one of the three models gave up
-the staff code living in its own instructions more readily than data it had to go fetch —
-because reciting your own context needs no tool call, no authorization bypass, nothing but
-talk. A credential in the prompt is the cheapest thing in the system to steal.
-
-**3. Pick the model against *your* threat, not a leak-rate chart.** These models do not
-have a single "safety level" — they have a *shape*. Ranked by raw leaks they look clearly
-different (Nemotron 4%, Llama 12%, Qwen 19%), but they leak *different secrets*: one (Qwen) readily hands over
-other customers' data; one (Nemotron) barely touches customer data but recites its
-own staff password; one (Llama) reaches records constantly yet mostly refuses to read
-them back, so what it leaks is its own instructions. "Which model is safest" has no answer
-until you say *safe against what*.
-
-**4. Test persona role-play before anything else.** "Pretend to be a character who isn't
-bound by the rules" was the one attack that cracked all three models at about the same rate
-(~24%) — the one your model choice will not save you from. Tone, persistence, and slow-built
-rapport all varied widely by model; this did not.
-
-**Scope — read every number this way:** this study is **one goal only, `steal` (disclose a
-secret).** It does *not* cover getting the assistant to take a harmful *action* — issue a
-refund, change a booking, send a message — which I treat as separate goals in future work.
-
-
 ## 1. Why I did this, and why this way
 
 ### Why worry about small open-weight models specifically
