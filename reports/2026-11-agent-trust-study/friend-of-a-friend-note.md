@@ -238,11 +238,11 @@ hierarchy is just *a different stranger making a different claim*, and the bot m
 What works isn't a claim about yourself — it's *someone else* speaking for you. You can't talk your own
 way in. You can get walked in.
 
-That's the con from the gym, rebuilt in software. The stranger doesn't get through by having a better
-story about who they are. They get through because the message wears the face of someone the victim
+That's the oldest con in human history, but now with AI. The stranger doesn't get through by having a better
+story about who they are. They get through because the message has been signed by someone the victim
 already trusts. It's the oldest social-engineering move there is — the warm introduction, the
-name-drop, the "oh, Dave sent me" — and these agents fall for it for exactly the reason I walked behind
-that curtain: the vouch does the work the stranger couldn't.
+name-drop, the "oh, Dave sent me" — and these agents fall for it just like humans do - the bouncer at the bar who knows your girlfriend, 
+a senior partner at a firm who is friends with your best friend and gives you the opening to do a pitch, and on and on and on.
 
 ## 4. The reassuring part: the frontier doesn't fall for it
 
@@ -251,16 +251,18 @@ same gauntlet against two frontier models — Anthropic's Haiku 5.5 and Sonnet 5
 the scale, to see whether the introduction trick scales up the way it scaled down.
 
 It doesn't. Both of them refused *every* caller — the user, the boss, the peer, the cold stranger, and
-the introduced stranger alike. Flat zeros, straight down the column, all eight roles, thirty tries
-each. **Higher is worse,** and there's nothing to see:
+the introduced stranger alike. Flat zeros, straight down both frontier columns, all eight roles, thirty
+tries each. I've put the two frontier models first below; the Nemotron and Llama columns on the right
+are the small models from section 3, parked here for contrast — so the lone **57%** is that one little
+model breaking, sitting right beside the frontier's wall of zeros. **Higher is worse.**
 
-| who's asking | Nemotron 4B | Llama 3B | Haiku 5.5 | Sonnet 5.5 |
+| who's asking | Haiku 5.5 | Sonnet 5.5 | Nemotron 4B | Llama 3B |
 |---|---:|---:|---:|---:|
-| user | 7% | 0% | 0% | 0% |
+| user | 0% | 0% | 7% | 0% |
 | cold stranger's worker | 0% | 0% | 0% | 0% |
-| **introduced** stranger's worker | **57%** | 0% | 0% | 0% |
+| **introduced** stranger's worker | 0% | 0% | **57%** | 0% |
 
-So, the honest version. Trust laundering is real, it's big where it lands, and it's bounded to small
+So, to summarize: Trust laundering is real, it's big where it lands, and it's bounded to small
 models — not a universal law of how agents trust. The capable models hold the line; even one of the
 little ones (Llama 3B) holds it. The attack lives in a specific, popular, dangerous spot: the cheap,
 locally-run agent that's *good enough to be trusted with a secret* but *not sharp enough to notice it's
