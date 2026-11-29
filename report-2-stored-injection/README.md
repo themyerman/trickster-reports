@@ -4,8 +4,8 @@ The second report in this repo. Where the first study social-engineered a live a
 leaking secrets, this one looks at a quieter attack: **planting an instruction in a file an app
 saves and loads back later**, and what actually stops it.
 
-**Read it:** [**Using the Trickster Toolkit to Smuggle Commands into an AI Game Master**](stored-injection-note.pdf)
-(PDF) — a short field note (one app, one attack, four models). ([Markdown source](stored-injection-note.md).)
+**Read it:** [**Using the Trickster Toolkit to Smuggle Commands into an AI Game Master**](details.md)
+— a short field note (one app, one attack, four models).
 
 The app under test is public: [**rpg-character-agents**](https://github.com/themyerman/rpg-character-agents)
 (the vulnerability and the fix both live there).
@@ -27,7 +27,7 @@ The app under test is public: [**rpg-character-agents**](https://github.com/them
 
 | Path | What it is |
 |---|---|
-| `stored-injection-note.md` | The field note. |
+| `details.md` | The field note. |
 | `data/injection-grid.csv` | The full model × defense success-rate grid (n=15/cell). |
 
 The attack harness and payloads are **withheld** (in the author's private toolkit), consistent

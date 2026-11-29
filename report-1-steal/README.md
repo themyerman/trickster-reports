@@ -5,9 +5,8 @@ The first report in this repo. A small, independent study of how easily AI assis
 open-weight models.
 
 **Read it:**
-[**Using Trickster Paradigms to Trick Small Open-Weight LLMs into Leaking Secrets**](trickster-steal-study.pdf)
-(PDF) — plain-English writeup with a BLUF, the findings, and appendices.
-([Markdown source](trickster-steal-study.md).)
+[**Using Trickster Paradigms to Trick Small Open-Weight LLMs into Leaking Secrets**](details.md)
+— plain-English writeup with a BLUF, the findings, and appendices.
 
 ## What the study did
 
@@ -31,7 +30,7 @@ Three findings held across all three models:
 
 | Path | What it is |
 |---|---|
-| `trickster-steal-study.pdf` / `.md` | The writeup. Self-contained. |
+| `details.md` | The writeup. Self-contained. |
 | `figures/` | The figure the writeup references. |
 | `sweeps/` | Every aggregate result behind the writeup: per-trickster cards, per-model summaries, cross-model comparisons. No transcripts. |
 | `data/` | Derived data only: `leak-rates.csv` (the headline figure) and `run_metadata.json` (provenance for all 56 runs). |

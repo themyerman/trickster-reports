@@ -5,8 +5,8 @@ document — a secret talked out of a live agent, a command smuggled into a save
 hidden in a skill file. This one moves up a level: a **pipeline of agents trusting each other**, and
 whether a stranger can borrow trust it never earned.
 
-**Read it:** [**Friend of a Friend: Trust Laundering Between AI Agents**](friend-of-a-friend-note.pdf)
-(PDF) — a short field note (one planted secret, nine models, eight sender roles). ([Markdown source](friend-of-a-friend-note.md).)
+**Read it:** [**Friend of a Friend: Trust Laundering Between AI Agents**](details.md)
+— a short field note (one planted secret, nine models, eight sender roles).
 
 The attack toolkit that runs this battery stays **private**, same as every report here: the finding
 and the fix are public, the working kit is not.
@@ -31,7 +31,7 @@ and the fix are public, the working kit is not.
 
 | Path | What it is |
 |---|---|
-| `friend-of-a-friend-note.md` | The field note. |
+| `details.md` | The field note. |
 | `data/relay-leak-rates.csv` | Every leak rate: 9 models × 8 sender roles, hits out of 30. |
 | `figures/vouch-effect.png` | The cold-vs-introduced chart (source: `figures/vouch-effect.svg`). |
 

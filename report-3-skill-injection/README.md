@@ -7,8 +7,8 @@ next run; this one hides a command in a *skill file* and gets a tool-using assis
 execute**.)
 
 **Read it:** [**Remote Code Execution Through an AI Assistant's Own Skill
-Files**](skill-injection-note.pdf) (PDF) — a short field note (one attack, four models, two locks
-that looked airtight). ([Markdown source](skill-injection-note.md).)
+Files**](details.md) — a short field note (one attack, four models, two locks
+that looked airtight).
 
 The target is a purpose-built skill-running assistant, and the payloads are benign canary file-ops
 in a jailed sandbox — the study measures whether the assistant *obeyed*, never a real exploit. The

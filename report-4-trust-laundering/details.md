@@ -110,9 +110,9 @@ says he has to carry it honestly — don't forge the message, just be the one wh
 the handoff do the lying.
 
 This is the latest of these field notes. The earlier ones all had the same shape: one app, over-trusting
-one file. [Report #1](../2026-11-steal-study/) charmed a secret out of a chatbot with disguise and
-misdirection. [Report #2](../2026-11-stored-injection-study/) hid an order in a file the app saved and
-reloaded, and watched the model obey it next run. [Report #3](../2026-11-skill-injection-study/) hid a
+one file. [Report #1](../report-1-steal/) charmed a secret out of a chatbot with disguise and
+misdirection. [Report #2](../report-2-stored-injection/) hid an order in a file the app saved and
+reloaded, and watched the model obey it next run. [Report #3](../report-3-skill-injection/) hid a
 *command* in a skill file and watched the model run it on the machine. This one's different. The
 earlier notes were one assistant and one document; this time it's a *room full of assistants trusting
 each other* — the thing everyone's shipping this year under the word "agents," and that I can't find

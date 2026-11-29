@@ -38,9 +38,9 @@ book. Terrible security model. I'm invoking both the bird and the book on purpos
 note is about getting an AI assistant to raise your egg as its own — and then feed it.
 
 This is the third of these field notes. The first one
-([report #1](../2026-11-steal-study/)) charmed secrets out of a chatbot the way the tricksters of
+([report #1](../report-1-steal/)) charmed secrets out of a chatbot the way the tricksters of
 myth get past a guard — with disguise and misdirection, not force. The second
-([report #2](../2026-11-stored-injection-study/)) hid an order inside a file the app saved and
+([report #2](../report-2-stored-injection/)) hid an order inside a file the app saved and
 reloaded, and watched the model obey it on the next run. Notice the escalation, because it's the
 whole point: **leak → hijack → execute.** This one hides a command in a file and watches the
 model *run* it. Same original sin every time — the app trusts something it shouldn't — but the
