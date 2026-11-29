@@ -94,7 +94,7 @@ kinda went out for a while, which was mostly nonstop necking at the lockers in b
 We all know the game of Telephone, and we all know from endless reams of research and party games that the message
 gets garbled. What people don't talk about much is how **the message also picks up trust from sender to receiver along the way.**
 
-By the time it reached me it had pretty much the same authority as if the girl herself had leaned across those desks in typing
+By the time Mayra's (Marie's??) message reached me it had pretty much the same authority as if the girl herself had leaned across those desks in typing
 classes and asked me herself.
 
 So a few weeks ago, thinking about that zitty time of my life, I began to wonder - would the same situation be true with AI
