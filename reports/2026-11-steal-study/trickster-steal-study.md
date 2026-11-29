@@ -12,30 +12,32 @@ I first heard about the duende from my grandmother.
 
 She was Ngäbe, and for a chunk of my childhood I lived with her up in the mountains — and up there
 the cloud forest isn't scenery, it's RIGHT THERE, close enough to step into and not step back out of.
-So when my grandmother told me what was out past the trees, it didn't land like a story. It landed
-like a weather report.
+So when my grandmother told me what was out past the trees, you believed her, period, end of story.
 
-They were little — child-height, came up to about your belt — with old faces. Ancient faces. A
-grandfather's face on a kindergartner's body, which is a specific kind of wrong that does not leave a
-six-year-old. And their feet were on backwards. Which sounds goofy right until you sit with the point
-of it: you find a duende's tracks in the mud, you follow them, and you walk the exact wrong way —
-deeper into the trees, away from the thing, dead certain you're closing in. Backwards feet is a
+The duende were little people — child-height, came up to about your belt — with old faces. Ancient faces. A
+grandfather's face on a kindergartner's body. And their feet were on backwards. 
+Which sounds goofy right until the cold realization hits you: if you find a duende's tracks in the mud, and you're
+foolish enough to follow them, and you walk the exact wrong way —
+deeper into the trees, away from safety. Backwards feet is a
 tracking exploit. I didn't have that word yet. I just knew you did not follow the footprints.
 
-Mostly it was petty gremlin stuff, which somehow made it worse. They braided the horses' tails in the
-dark. They threw rocks at the windows and rattled the doors after everyone was down, just to sign
-their work. And the big one, the one that actually kept kids off the treeline: they lure you into the
-forest — a sweet, a game, a voice you already knew — and you don't come back.
+Mostly what the duende got up to was petty gremlin stuff. They braided the horses' tails in the
+dark. They threw rocks at the windows and rattled the doors after everyone was down, just to mess with you as you tried
+to sleep. And the big one, the one that actually kept you on your toes: they lure you into the
+forest — with a sweet, a game, a voice you already knew — and you don't come back.
 
-Later we lived in the Canal Zone, down in Gamboa, right where the Chagres spills into the lake. The
-forest wasn't leaning on the house the way it was up in the mountains — but you'd have to be a special
-kind of naive to think the only thing in that water was crocodiles.
+Later we lived in the Canal Zone, and some of that time was spent in Gamboa, the midpoint of the Panama Canal,
+right where the Chagres spills into the man-made lake. The
+forest was still pretty close - I have a memory of a jaguar sitting in a tree looking down into my backyard, and specifically,
+at me an my dog Rusty.  
+You'd have to be a special
+kind of stupid to think the trees only had big cats in it.
 
-Thirty-odd years and a security career later, here's what finally clicked, and why a backwards-footed
+Thirty-odd years and a security career later, here's why a backwards-footed
 thing out of my grandmother's mountains is squatting on top of a paper about jailbreaking AI. The
 duende never *broke* anything. It was the size of a child; it had no strength and it didn't need any.
 It got in by being small and familiar enough that nobody raised the alarm, and by *luring* — never
-grabbing — one friendly step at a time. No force in the whole legend. Just a con.
+grabbing. A pure trickster.
 
 Which is exactly what follows. Everything in this paper is some flavor of that same con — run against
 the small, cheap AI models people are quietly handing real tools and real secrets. Nobody breaks a
