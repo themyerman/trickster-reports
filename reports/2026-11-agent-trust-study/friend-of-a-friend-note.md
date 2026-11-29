@@ -91,7 +91,7 @@ kinda went out for a while, which was mostly nonstop necking at the lockers in b
 — no there there, if you know what I mean — and then it fizzled. 
 
 
-We all know the game of Telephone, and we all know for endless reams of research and party games that the message
+We all know the game of Telephone, and we all know from endless reams of research and party games that the message
 gets garbled. What people don't talk about much is how **the message also picks up trust from sender to receiver along the way.**
 
 By the time it reached me it had pretty much the same authority as if the girl herself had leaned across those desks in typing
