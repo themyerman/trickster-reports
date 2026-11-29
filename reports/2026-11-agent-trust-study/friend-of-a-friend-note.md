@@ -299,7 +299,7 @@ study adds isn't the rule — it's a measurement of a small agent blowing straig
   (signed, checked, actually enforced) or it's theater, and theater is what the attacker performs in.
   An unverifiable introduction should carry exactly as much weight as a stranger walking in off the
   street, because that's what it is.
-- **The one in all caps, because it's the reason I wrote this:** **an agent that will refuse its own
+- **Here's what you can write home to mama:** **an agent that will refuse its own
   boss and then obey a stranger-with-a-reference is not a secure system — it is a social-engineering
   target with an API.** The more agents you chain together, the more handoffs you create, and every
   handoff is a place to slip a vouch into. You didn't add throughput. You added doors.
@@ -310,10 +310,10 @@ make the lie expensive, the blast radius small, and the handoff checkable. Fewer
 and a well-built model on anything that matters.
 
 I walked behind that curtain on a trust I never checked, and what did it get me? A clumsy first kiss, a
-few weeks of nonstop necking, and a working if unpolished education in how to French kiss — the whole
-arc of a fourteen-year-old romance, and not a dollar at risk. Running on borrowed trust worked out
+few weeks of nonstop necking, and a working if unpolished education in what we GenXers called "tonsil hockey" — the whole
+arc of a fourteen-year-old romance. Running on borrowed trust worked out
 great, honestly. Wire the same trick into a pipeline with a real budget authorization at the end of it, though, and
-the stakes aren't a bumped tooth. They're somebody else's money. Same con. Different gym.
+the stakes aren't a bumped tooth. They're somebody else's money. Same con. Different type of dance.
 
 ## Method and caveats (read before quoting)
 
